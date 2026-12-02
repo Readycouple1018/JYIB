@@ -67,14 +67,14 @@ wedding: {
   // ── 마음 전하실 곳 ──
   accounts: {
     groom: [
-      { role: "신랑", name: "허준영", bank: "    은행", number: "000-0000000-000-00" },
-      { role: "아버지", name: "허윤선", bank: "    은행", number: "000-0000000-000-00" },
-      { role: "어머니", name: "임성옥", bank: "    은행", number: "000-0000000-000-00" }
+      { role: "신랑", name: "허준영", bank: "  은행", number: "000-000-000-000" },
+      { role: "아버지", name: "허윤선", bank: "  은행", number: "000-000-000-000" },
+      { role: "어머니", name: "임성옥", bank: "  은행", number: "000-000-000-000" }
     ],
     bride: [
-      { role: "신부", name: "최인비", bank: "    은행", number: "000-0000000-000-00" },
-      { role: "아버지", name: "최장헌", bank: "    은행", number: "000-0000000-000-00" }
-      { role: "어머니", name: "한진숙", bank: "    은행", number: "000-0000000-000-00" }
+      { role: "신부", name: "최인비", bank: "  뱅크", number: "000-000-000-000" },
+      { role: "아버지", name: "최장헌", bank: "  은행", number: "000-000-000-000" }
+      { role: "어머니", name: "한진숙", bank: "  은행", number: "000-000-000-000" }
     ]
   },
 
