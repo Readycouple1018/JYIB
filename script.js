@@ -287,7 +287,7 @@
 
       // 결혼식 이후 (경과 시간 카운팅, 결혼식 당일 = 1일째)
       const elapsed = now - target;
-      const elapsedDays = Math.floor(elapsed / (1000 * 60 * 60 * 24)) + 1;
+      const elapsedDays = Math.floor(elapsed / (1000 * 60 * 60 * 24)) ;
       const hours = Math.floor((elapsed / (1000 * 60 * 60)) % 24);
       const minutes = Math.floor((elapsed / (1000 * 60)) % 60);
       const seconds = Math.floor((elapsed / 1000) % 60);
